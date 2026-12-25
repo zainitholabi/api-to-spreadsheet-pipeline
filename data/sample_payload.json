@@ -1,0 +1,227 @@
+{
+    "records": [
+        {
+            "amount": 250000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Semarang",
+                "email": "sari.wulandari@example.com",
+                "name": "Sari Wulandari"
+            },
+            "id": "ORD-1001",
+            "payment": {
+                "channel": "mobile_banking",
+                "method": "qris"
+            },
+            "status": "paid",
+            "updated_at": "2026-12-20T09:15:00+07:00"
+        },
+        {
+            "amount": 175000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Salatiga",
+                "email": "budi.santoso@example.com",
+                "name": "Budi Santoso"
+            },
+            "id": "ORD-1002",
+            "payment": {
+                "channel": "virtual_account",
+                "method": "bank_transfer"
+            },
+            "status": "shipped",
+            "updated_at": "2026-12-20T10:02:00+07:00"
+        },
+        {
+            "amount": 180000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Yogyakarta",
+                "email": "dewi.anggraini@example.com",
+                "name": "Dewi Anggraini"
+            },
+            "id": "ORD-1003",
+            "payment": {
+                "channel": "app",
+                "method": "e_wallet"
+            },
+            "status": "pending",
+            "updated_at": "2026-12-20T11:00:00+07:00"
+        },
+        {
+            "amount": 320000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Solo",
+                "email": "agus.prasetyo@example.com",
+                "name": "Agus Prasetyo"
+            },
+            "id": "ORD-1004",
+            "payment": {
+                "channel": "pos",
+                "method": "debit_card"
+            },
+            "status": "paid",
+            "updated_at": "2026-12-20T11:40:00+07:00"
+        },
+        {
+            "amount": 99000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Magelang",
+                "email": "rina.amelia@example.com",
+                "name": "Rina Amelia"
+            },
+            "id": "ORD-1005",
+            "payment": {
+                "channel": "app",
+                "method": "qris"
+            },
+            "status": "paid",
+            "updated_at": "2026-12-20T12:05:00+07:00"
+        },
+        {
+            "amount": 180000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Yogyakarta",
+                "email": "dewi.anggraini@example.com",
+                "name": "Dewi Anggraini"
+            },
+            "id": "ORD-1003",
+            "payment": {
+                "channel": "app",
+                "method": "e_wallet"
+            },
+            "status": "paid",
+            "updated_at": "2026-12-20T13:20:00+07:00"
+        },
+        {
+            "amount": 450000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Purwokerto",
+                "email": "joko.hartono@example.com",
+                "name": "Joko Hartono"
+            },
+            "id": "ORD-1006",
+            "payment": {
+                "channel": "virtual_account",
+                "method": "bank_transfer"
+            },
+            "status": "cancelled",
+            "updated_at": "2026-12-20T14:00:00+07:00"
+        },
+        {
+            "amount": 210000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Kudus",
+                "email": "fitri.rahmawati@example.com",
+                "name": "Fitri Rahmawati"
+            },
+            "id": "ORD-1007",
+            "payment": {
+                "channel": "app",
+                "method": "e_wallet"
+            },
+            "status": "pending",
+            "updated_at": "2026-12-20T14:30:00+07:00"
+        },
+        {
+            "amount": 135000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Tegal",
+                "email": "andi.kurniawan@example.com",
+                "name": "Andi Kurniawan"
+            },
+            "id": "ORD-1008",
+            "payment": {
+                "channel": "mobile_banking",
+                "method": "qris"
+            },
+            "status": "paid",
+            "updated_at": "2026-12-20T15:10:00+07:00"
+        },
+        {
+            "amount": 275000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Pekalongan",
+                "email": "maya.kusuma@example.com",
+                "name": "Maya Kusuma"
+            },
+            "id": "ORD-1009",
+            "payment": {
+                "channel": "web",
+                "method": "credit_card"
+            },
+            "status": "refunded",
+            "updated_at": "2026-12-20T15:45:00+07:00"
+        },
+        {
+            "amount": 160000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Cilacap",
+                "email": "rudi.hartawan@example.com",
+                "name": "Rudi Hartawan"
+            },
+            "id": "ORD-1010",
+            "payment": {
+                "channel": "virtual_account",
+                "method": "bank_transfer"
+            },
+            "status": "shipped",
+            "updated_at": "2026-12-20T16:20:00+07:00"
+        },
+        {
+            "amount": 210000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Kudus",
+                "email": "fitri.rahmawati@example.com",
+                "name": "Fitri Rahmawati"
+            },
+            "id": "ORD-1007",
+            "payment": {
+                "channel": "app",
+                "method": "e_wallet"
+            },
+            "status": "paid",
+            "updated_at": "2026-12-20T17:05:00+07:00"
+        },
+        {
+            "amount": 185000,
+            "currency": "IDR",
+            "customer": {
+                "city": "Yogyakarta",
+                "email": "dewi.anggraini@example.com",
+                "name": "Dewi Anggraini"
+            },
+            "id": "ORD-1003",
+            "payment": {
+                "channel": "app",
+                "method": "e_wallet"
+            },
+            "status": "shipped",
+            "updated_at": "2026-12-21T08:30:00+07:00"
+        },
+        {
+            "currency": "IDR",
+            "customer": {
+                "city": "Jepara",
+                "email": "tono.wijaya@example.com",
+                "name": "Tono Wijaya"
+            },
+            "id": "ORD-1011",
+            "payment": {
+                "channel": "app",
+                "method": "qris"
+            },
+            "status": "pending",
+            "updated_at": "2026-12-21T09:00:00+07:00"
+        }
+    ]
+}
